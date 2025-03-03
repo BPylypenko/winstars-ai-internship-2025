@@ -1,0 +1,13 @@
+name: mnist_classifiers
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy>2.0
+  - scikit-learn
+  - matplotlib
+  - jupyter
+  - pip
+  - pip:
+    - tensorflow==2.18.*
