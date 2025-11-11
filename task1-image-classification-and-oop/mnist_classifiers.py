@@ -4,16 +4,9 @@ import numpy as np
 from sklearn.ensemble import RandomForestClassifier
 from tensorflow.keras.datasets import mnist
 from tensorflow.keras.initializers import HeNormal
-from tensorflow.keras.layers import (
-    BatchNormalization,
-    Conv2D,
-    Dense,
-    Dropout,
-    Flatten,
-    Input,
-    MaxPooling2D,
-    PReLU,
-)
+from tensorflow.keras.layers import (BatchNormalization, Conv2D, Dense,
+                                     Dropout, Flatten, Input, MaxPooling2D,
+                                     PReLU)
 from tensorflow.keras.models import Sequential
 
 
@@ -83,7 +76,9 @@ class BaseMnistClassifier(MnistClassifierInterface):
         try:
             return getattr(self.model, attr)
         except AttributeError as error:
-            raise AttributeError(f"{type(self).__name__!r} object has no attribute {attr!r}") from error
+            raise AttributeError(
+                f"{type(self).__name__!r} object has no attribute {attr!r}"
+            ) from error
 
     def train(self, x, y, epochs=10, batch_size=64, verbose=1, **kwargs):
         """
