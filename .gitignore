@@ -52,3 +52,4 @@ env/
 
 # Track requirements.txt files
 !*requirements.txt
+!task2-NER-image-classification/NER_dataset/*.csv
