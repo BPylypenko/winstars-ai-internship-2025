@@ -1,5 +1,8 @@
 numpy
+pandas
 scikit-learn
 tensorflow==2.18
+transformers==4.57.1
+keras-hub
 matplotlib
 jupyter

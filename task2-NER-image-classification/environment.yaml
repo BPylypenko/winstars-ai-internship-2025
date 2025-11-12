@@ -1,13 +1,16 @@
-name: ner_image_classification
+name: task2-ner-image-classification
 channels:
   - conda-forge
-  - defaults
 dependencies:
   - python=3.10
-  - numpy>2.0
+  - numpy
+  - pandas
   - scikit-learn
+  - seaborn
   - matplotlib
   - jupyter
-  - pip
+  - transformers==4.57.1
+  - pip=25.2
   - pip:
-    - tensorflow==2.18.*
+      - tensorflow[and-cuda]==2.18
+      - keras-hub
